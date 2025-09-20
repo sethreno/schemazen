@@ -1,7 +1,7 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
     <LangVersion>10.0</LangVersion>
-    <TargetFrameworks>net5.0;net6.0;net48</TargetFrameworks>
+    <TargetFrameworks>net8.0;net48</TargetFrameworks>
     <OutputType>Library</OutputType>
     <RootNamespace>SchemaZen.Library</RootNamespace>
     <AssemblyName>SchemaZen.Library</AssemblyName>
